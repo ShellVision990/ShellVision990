@@ -10,7 +10,7 @@
 Im an Asexual
 My favorite Food is burgers and my favorite animal are cats
 I'm lactose intolerant 
-I like watching Cideos of people adopting cats
+I like watching Videos of people adopting cats
            🤢 I hate Peanut Butter!! 🙂‍↔️
            Got questions?Ask Me in pony town- but I might be offline 
            sometimes,so ask me when you can!
